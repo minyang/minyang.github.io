@@ -1,0 +1,8 @@
+# Hugo build output
+/dist/
+/dist-preview/
+/resources/_gen/
+.hugo_build.lock
+
+# OS / editor
+.DS_Store
