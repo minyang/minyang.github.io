@@ -29,7 +29,7 @@ enableEmoji = true
 
   [params.homeInfoParams]
     Title = "Min Yang Jung"
-    Content = "I currently work at [Intuitive Surgical](https://www.intuitive.com) as a software engineering manager, where we develop the world's most widely used robotic surgical platforms for minimally invasive surgery."
+    Content = "I am an engineering leader at [Intuitive](https://www.intuitive.com) working on the [da Vinci robotic surgical systems](https://www.intuitive.com/en-us/products-and-services/da-vinci), world-class robotic surgical platforms for minimally invasive surgery."
 
   [[params.socialIcons]]
     name = "github"
@@ -57,8 +57,8 @@ enableEmoji = true
     serverURL = "plausible.io"
 
   [params.umami]
-    siteID = ""
-    scriptURL = ""
+    siteID = "65dca465-e71f-4409-b25d-3814f1f3078b"
+    scriptURL = "https://cloud.umami.is/script.js"
 
 [menu]
   [[menu.main]]

@@ -1,24 +1,19 @@
 ---
 title: "Publications"
 url: "/publications/"
-ShowToc: false
+ShowToc: true
 ---
-
-* [Journals and Conferences](#journals-and-conferences)
-* [Patent](#patent)
-* [Thesis](#thesis)
-* [Technical Reports](#technical-reports)
 
 ## Journals and Conferences
 
-- <ins>M. Y. Jung</ins>, and P. Kazanzides, 
+- <ins>M. Y. Jung</ins>, and P. Kazanzides,
 "**An Architectural Approach to Safety of Component-based Robotic Systems**,"
-_IEEE Intl. Conf. on Robotics and Automation (ICRA)_, Stockholm, Sweden, May 2016 
+_IEEE Intl. Conf. on Robotics and Automation (ICRA)_, Stockholm, Sweden, May 2016
 <a href='http://dx.doi.org/10.1109/ICRA.2016.7487511' target=_blank>{{< icon-link >}}</a>
 <a href='https://github.com/minyang/public/blob/master/papers/icra16-MJ.pdf' target=_blank>{{< icon-download >}}</a>
 - <ins>M. Y. Jung</ins>, M. Balicki, A. Deguet, R. H. Taylor, and P. Kazanzides,
 "**Lessons Learned from the Development of Component-Based Medical Robot Systems**,"
-_Journal of Software Engineering for Robotics_, 5(2):25-41, Sep. 2014 
+_Journal of Software Engineering for Robotics_, 5(2):25-41, Sep. 2014
 <a href='http://joser.unibg.it/index.php?journal=joser&page=issue&op=view&path%5B%5D=6' target=_blank>{{< icon-link >}}</a>
 <a href='https://github.com/minyang/public/blob/master/papers/joser14-MJ.pdf' target=_blank>{{< icon-download >}}</a>
 - <ins>M. Y. Jung</ins>, Russell H. Taylor, and P. Kazanzides,
@@ -78,14 +73,15 @@ _IEEE Engineering in Medicine and Biology Society (EMBS)_, pp. 705-708, 2007
 _IEEE Engineering in Medicine and Biology Society (EMBS)_, pp. 3665-3668, 2007
 <a href='http://dx.doi.org/10.1109/IEMBS.2007.4353126' target=_blank>{{< icon-link >}}</a>
 
-## Patent
+## Patents
 
-- Method to determine optimal bone placement to improve robotic cutting and maximize workspace (*to be published*)
+- <a href='https://patents.google.com/patent/WO2026107277A1/en' target=_blank>Systems and Methods for Optimizing Medical Procedures</a>, WIPO PCT Application WO2026107277A1 (Intuitive Surgical Operations, Inc.) (first author; co-invented with A. Jarc, O. Mohareri, B. Hoffman, et al.)
+- <a href='https://patents.google.com/patent/US11986246B2/en' target=_blank>Method to determine bone placement in a robot workspace</a>, US Patent US11986246 B2 (Think Surgical, Inc.), issued May 2024. (Co-invented with J. Roldan and et al.)
 
 ## Thesis
 
 - M. Y. Jung, "**State-based Safety of Component-based Medical and Surgical Robot Systems**,"
-Ph.D. thesis, The Johns Hopkins University, Baltimore, Maryland, USA, May. 2015 
+Ph.D. thesis, The Johns Hopkins University, Baltimore, Maryland, USA, May. 2015
 <a href='http://jhir.library.jhu.edu/handle/1774.2/39512' target=_blank>{{< icon-link >}}</a>
 <a href='https://drive.google.com/open?id=0BwGcEiVvK4n9RUJmSXhUYW90SG8' target=_blank>{{< icon-download >}}</a>
   - Advisor: <a href='http://smarts.lcsr.jhu.edu/people/peter-kazanzides' target=_blank>Dr. Peter Kazanzides</a>
