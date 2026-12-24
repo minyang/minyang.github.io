@@ -1,0 +1,91 @@
+# Alternative theme config: closest modern match to the original Lanyon/Poole style.
+# Preview locally with: hugo server -D --config hugo.coder.toml
+# To make this the default theme, replace hugo.toml with this file.
+
+baseURL = "https://minyangjung.com/"
+locale = "en-us"
+title = "Min Yang Jung"
+theme = "hugo-coder"
+publishDir = "dist"
+enableRobotsTXT = true
+enableEmoji = true
+
+[pagination]
+  pagerSize = 10
+
+[services.googleAnalytics]
+  # Replace with your GA4 Measurement ID (e.g., "G-XXXXXXXXXX").
+  id = ""
+
+[params]
+  author = "Min Yang Jung"
+  info = "Software, Safety, and Medical Robotics"
+  description = "Min Yang Jung works in the medical device industry developing products for the da Vinci surgical systems."
+  keywords = "blog,software,safety,medical robotics"
+  avatarURL = "/assets/profile.jpg"
+
+  dateFormat = "Jan 2, 2006"
+  since = 2016
+  colorScheme = "auto"
+  hideColorSchemeToggle = false
+
+  # --- Privacy-friendly visitor analytics (built into hugo-coder) ---
+  [params.goatCounter]
+    code = ""  # e.g., "minyangjung"
+
+  [params.plausibleAnalytics]
+    domain = ""  # e.g., "minyangjung.com"
+    serverURL = "plausible.io"
+
+  [params.umami]
+    siteID = ""
+    scriptURL = ""
+
+[[params.social]]
+  name = "GitHub"
+  icon = "fa-brands fa-github fa-2x"
+  weight = 1
+  url = "https://github.com/minyang"
+
+[[params.social]]
+  name = "LinkedIn"
+  icon = "fa-brands fa-linkedin fa-2x"
+  weight = 2
+  url = "https://www.linkedin.com/in/min-yang-jung-763b5839"
+
+[[params.social]]
+  name = "Email"
+  icon = "fa-solid fa-envelope fa-2x"
+  weight = 3
+  url = "mailto:contact@minyangjung.com"
+
+[[params.social]]
+  name = "RSS"
+  icon = "fa-solid fa-rss fa-2x"
+  weight = 4
+  url = "/index.xml"
+
+[menu]
+  [[menu.main]]
+    name = "Blog"
+    url = "/blog/"
+    weight = 10
+  [[menu.main]]
+    name = "Publications"
+    url = "/publications/"
+    weight = 20
+  [[menu.main]]
+    name = "Tags"
+    url = "/tags/"
+    weight = 30
+  [[menu.main]]
+    name = "About"
+    url = "/about/"
+    weight = 40
+
+[markup]
+  [markup.goldmark]
+    [markup.goldmark.renderer]
+      unsafe = true
+  [markup.highlight]
+    noClasses = false

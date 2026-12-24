@@ -1,0 +1,30 @@
+{{- if hugo.IsProduction -}}
+  {{- /* Google Analytics 4 (set [services.googleAnalytics] id in hugo.toml) */ -}}
+  {{- with site.Config.Services.GoogleAnalytics.ID -}}
+    <script async src="https://www.googletagmanager.com/gtag/js?id={{ . }}"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', '{{ . }}');
+    </script>
+  {{- end -}}
+
+  {{- /* GoatCounter (privacy-friendly, free, no cookies) */ -}}
+  {{- with site.Params.goatCounter.code -}}
+    <script data-goatcounter="https://{{ . }}.goatcounter.com/count"
+            async src="//gc.zgo.at/count.js"></script>
+  {{- end -}}
+
+  {{- /* Plausible Analytics */ -}}
+  {{- with site.Params.plausibleAnalytics.domain -}}
+    <script defer data-domain="{{ . }}"
+            src="https://{{ site.Params.plausibleAnalytics.serverURL | default "plausible.io" }}/js/script.js"></script>
+  {{- end -}}
+
+  {{- /* Umami Analytics */ -}}
+  {{- if and site.Params.umami.siteID site.Params.umami.scriptURL -}}
+    <script defer src="{{ site.Params.umami.scriptURL }}"
+            data-website-id="{{ site.Params.umami.siteID }}"></script>
+  {{- end -}}
+{{- end -}}
