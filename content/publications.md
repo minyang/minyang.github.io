@@ -79,7 +79,7 @@ _IEEE Engineering in Medicine and Biology Society (EMBS)_, pp. 3665-3668, 2007
 
 ## Patents
 
-- <a href='https://patents.google.com/patent/WO2026107277A1/en' target=_blank>Systems and Methods for Optimizing Medical Procedures</a>, WIPO PCT Application WO2026107277A1 (Intuitive Surgical Operations, Inc.) (first author; co-invented with A. Jarc, O. Mohareri, B. Hoffman, et al.)
+- <a href='https://patents.google.com/patent/WO2026107277A1/en' target=_blank>Systems and Method for Optimizing Medical Procedures</a>, WIPO PCT Application WO2026107277A1 (Intuitive Surgical Operations, Inc.), published May 2026. (first author; co-invented with A. Jarc, O. Mohareri, B. Hoffman, et al.)
 - <a href='https://patents.google.com/patent/US11986246B2/en' target=_blank>Method to determine bone placement in a robot workspace</a>, US Patent US11986246 B2 (Think Surgical, Inc.), issued May 2024. (Co-invented with J. Roldan and et al.)
 
 ## Thesis
