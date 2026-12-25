@@ -6,6 +6,10 @@ ShowToc: true
 
 ## Journals and Conferences
 
+- J. Roldan, <ins>M. Y. Jung</ins>, Feimo Shen, and Dejan Milutinović,
+"**Robot-Assisted Orthopedic Surgery Bone Pose Identification Using Task-Specific Capability Maps**,"
+_IEEE Intl. Conf. on Automation, Robotics and Applications (ICARA)_, 2023
+<a href='https://doi.org/10.1109/ICARA56516.2023.10126064' target=_blank>{{< icon-link >}}</a>
 - <ins>M. Y. Jung</ins>, and P. Kazanzides,
 "**An Architectural Approach to Safety of Component-based Robotic Systems**,"
 _IEEE Intl. Conf. on Robotics and Automation (ICRA)_, Stockholm, Sweden, May 2016
