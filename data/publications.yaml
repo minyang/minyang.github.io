@@ -1,0 +1,183 @@
+# Single source of truth for publications, patents, thesis, and technical reports.
+# Used by:
+#   - website (Hugo): rendered directly on https://minyangjung.com/publications/
+#   - nvidia (Typst): fetched into data/publications.yaml via `make sync-pubs`
+#
+# Field notes:
+#   - `citation` is the plain-text string rendered by Typst in nvidia CV/Resume PDFs.
+#   - `authors_html` / `title` / `venue` / `link` / `pdf` are rendered by Hugo on the website.
+#   - Set `show_on_web: false` to include an item only in the CV (defaults to true).
+
+patents:
+  - title: "Systems and Method for Optimizing Medical Procedures"
+    meta: "M. Y. Jung (First Inventor), A. Jarc, O. Mohareri, B. Hoffman, et al., WIPO PCT App. WO2026107277A1 (Intuitive Surgical Operations, Inc.), published May 2026"
+    web_meta: "WIPO PCT Application WO2026107277A1 (Intuitive Surgical Operations, Inc.), published May 2026. (first author; co-invented with A. Jarc, O. Mohareri, B. Hoffman, et al.)"
+    authors:
+      - "*Min Yang Jung*"
+      - "Anthony M. Jarc"
+      - "Omid Mohareri"
+      - "Brian D. Hoffman"
+      - "et al."
+    date: "2026-05"
+    journal: "WIPO PCT Application WO2026107277A1 (Intuitive Surgical Operations, Inc.)"
+    url: "https://patents.google.com/patent/WO2026107277A1/en"
+
+  - title: "Method to determine bone placement in a robot workspace"
+    meta: "J. Roldan, M. Y. Jung, et al., U.S. Patent US11986246B2 (THINK Surgical, Inc.), issued May 2024"
+    web_meta: "US Patent US11986246 B2 (Think Surgical, Inc.), issued May 2024. (Co-invented with J. Roldan and et al.)"
+    authors:
+      - "Jay Roldan"
+      - "*Min Yang Jung*"
+      - "et al."
+    date: "2024-05"
+    journal: "US Patent US11986246B2 (THINK Surgical, Inc.)"
+    url: "https://patents.google.com/patent/US11986246B2/en"
+
+publications:
+  - authors_html: "J. Roldan, <ins>M. Y. Jung</ins>, Feimo Shen, and Dejan Milutinović,"
+    title: "Robot-Assisted Orthopedic Surgery Bone Pose Identification Using Task-Specific Capability Maps"
+    venue: "IEEE Intl. Conf. on Automation, Robotics and Applications (ICARA)"
+    date_note: "2023"
+    citation: 'J. Roldan, M. Y. Jung, F. Shen, and D. Milutinović, "Robot-Assisted Orthopedic Surgery Bone Pose Identification Using Task-Specific Capability Maps," IEEE Intl. Conf. on Automation, Robotics and Applications (ICARA), 2023.'
+
+  - authors_html: "<ins>M. Y. Jung</ins>, and P. Kazanzides,"
+    title: "An Architectural Approach to Safety of Component-based Robotic Systems"
+    venue: "IEEE Intl. Conf. on Robotics and Automation (ICRA)"
+    date_note: "Stockholm, Sweden, May 2016"
+    link: "http://dx.doi.org/10.1109/ICRA.2016.7487511"
+    pdf: "/assets/papers/icra16-MJ.pdf"
+    citation: 'M. Y. Jung and P. Kazanzides, "An Architectural Approach to Safety of Component-based Robotic Systems," IEEE Intl. Conf. on Robotics and Automation (ICRA), Stockholm, Sweden, May 2016.'
+
+  - authors_html: "<ins>M. Y. Jung</ins>, M. Balicki, A. Deguet, R. H. Taylor, and P. Kazanzides,"
+    title: "Lessons Learned from the Development of Component-Based Medical Robot Systems"
+    venue: "Journal of Software Engineering for Robotics"
+    date_note: "5(2):25-41, Sep. 2014"
+    link: "http://joser.unibg.it/index.php?journal=joser&page=issue&op=view&path%5B%5D=6"
+    pdf: "/assets/papers/joser14-MJ.pdf"
+    citation: 'M. Y. Jung, M. Balicki, A. Deguet, R. H. Taylor, and P. Kazanzides, "Lessons Learned from the Development of Component-Based Medical Robot Systems," Journal of Software Engineering for Robotics, 5(2):25-41, Sep. 2014.'
+
+  - authors_html: "<ins>M. Y. Jung</ins>, Russell H. Taylor, and P. Kazanzides,"
+    title: "Safety Design View: A Conceptual Framework for Systematic Understanding of Safety Features of Medical Robot Systems"
+    venue: "IEEE Intl. Conf. on Robotics and Automation (ICRA)"
+    date_note: "Hong Kong, China, May 2014"
+    link: "http://dx.doi.org/10.1109/ICRA.2014.6907107"
+    pdf: "/assets/papers/icra14-MJ.pdf"
+    citation: 'M. Y. Jung, R. H. Taylor, and P. Kazanzides, "Safety Design View: A Conceptual Framework for Systematic Understanding of Safety Features of Medical Robot Systems," IEEE Intl. Conf. on Robotics and Automation (ICRA), Hong Kong, China, May 2014.'
+
+  - authors_html: "<ins>M. Y. Jung</ins> and P. Kazanzides,"
+    title: "Run-time Safety Framework for Component-based Medical Robots"
+    venue: "Medical Cyber Physical Systems Workshop"
+    date_note: "CPSWeek 2013, Philadelphia, PA, USA, 2013"
+    link: "http://mlab-upenn.github.io/medcps_workshop/2013"
+    pdf: "/assets/papers/mcps13-MJ.pdf"
+    citation: 'M. Y. Jung and P. Kazanzides, "Run-time Safety Framework for Component-based Medical Robots," Medical Cyber Physical Systems Workshop, CPSWeek 2013, Philadelphia, PA, USA, 2013.'
+
+  - authors_html: "<ins>M. Y. Jung</ins> and P. Kazanzides,"
+    title: "Fault Detection and Diagnosis for Component-based Robotic Systems"
+    venue: "IEEE Intl. Conf. on Technologies for Practical Robot Applications (TePRA)"
+    date_note: "Boston, MA, USA, 2012"
+    link: "http://dx.doi.org/10.1109/TePRA.2012.6269387"
+    pdf: "/assets/papers/tepra12-MJ.pdf"
+    citation: 'M. Y. Jung and P. Kazanzides, "Fault Detection and Diagnosis for Component-based Robotic Systems," IEEE Intl. Conf. on Technologies for Practical Robot Applications (TePRA), Boston, MA, USA, 2012.'
+
+  - authors_html: "<ins>M. Y. Jung</ins> and P. Kazanzides,"
+    title: "Systematic Performance Measurement of Component-based Robotic Systems"
+    venue: "Performance Metrics for Intelligent Systems (PerMIS) Workshop"
+    date_note: "Hyattsville, MD, USA, 2012 (poster)"
+    show_on_web: false
+    citation: 'M. Y. Jung and P. Kazanzides, "Systematic Performance Measurement of Component-based Robotic Systems," Performance Metrics for Intelligent Systems (PerMIS) Workshop, Hyattsville, MD, USA, 2012 (poster).'
+
+  - authors_html: "P. Kazanzides, <ins>M. Y. Jung</ins>, A. Deguet, B. Vagvolgyi, M. Balicki, and R. H. Taylor,"
+    title: "Component-based software for dynamic configuration and control of computer assisted intervention systems"
+    venue: "MICCAI Workshop on Systems and Architecture for Computer Assisted Interventions"
+    date_note: "Midas Journal, August 2011"
+    link: "http://www.midasjournal.org/browse/publication/813"
+    pdf: "/assets/papers/miccai11-wksp-MJ.pdf"
+    citation: 'P. Kazanzides, M. Y. Jung, A. Deguet, B. Vagvolgyi, M. Balicki, and R. H. Taylor, "Component-based software for dynamic configuration and control of computer assisted intervention systems," MICCAI Workshop on Systems and Architecture for Computer Assisted Interventions, Midas Journal, Aug. 2011.'
+
+  - authors_html: "M. Balicki, T. Xia, <ins>M. Y. Jung</ins>, A. Deguet, B. Vagvolgyi, P. Kazanzides, and R. H. Taylor,"
+    title: "Prototyping a Hybrid Cooperative and Tele-robotic Surgical System for Retinal Microsurgery"
+    venue: "MICCAI Workshop on Systems and Architecture for Computer Assisted Interventions"
+    date_note: "Midas Journal, August 2011"
+    link: "http://www.midasjournal.org/browse/publication/815"
+    pdf: "/assets/papers/miccai11-wksp-eyesaw-MJ.pdf"
+    citation: 'M. Balicki, T. Xia, M. Y. Jung, A. Deguet, B. Vagvolgyi, P. Kazanzides, and R. H. Taylor, "Prototyping a Hybrid Cooperative and Tele-robotic Surgical System for Retinal Microsurgery," MICCAI Workshop on Systems and Architecture for Computer Assisted Interventions, Midas Journal, Aug. 2011.'
+
+  - authors_html: "<ins>M. Y. Jung</ins>,"
+    title: "A Layered Approach for Identifying Systematic Faults of Component-based Software Systems"
+    venue: "Proc. of the 16th Intl. Workshop on Component-Oriented Programming (WCOP)"
+    date_note: "Boulder, Colorado, USA, 2011"
+    link: "http://dl.acm.org/citation.cfm?id=2000296"
+    pdf: "/assets/papers/wcop11-MJ.pdf"
+    citation: 'M. Y. Jung, "A Layered Approach for Identifying Systematic Faults of Component-based Software Systems," Proc. of the 16th Intl. Workshop on Component-Oriented Programming (WCOP), Boulder, CO, USA, 2011.'
+
+  - authors_html: "<ins>M. Y. Jung</ins>, A. Deguet, and P. Kazanzides,"
+    title: "A Component-based Architecture for Flexible Integration of Robotic Systems"
+    venue: "IEEE/RSJ Intl. Conf. on Intelligent Robots and Systems (IROS)"
+    date_note: "Taipei, Taiwan, 2010"
+    link: "http://dx.doi.org/10.1109/IROS.2010.5652394"
+    pdf: "/assets/papers/iros10-MJ.pdf"
+    citation: 'M. Y. Jung, A. Deguet, and P. Kazanzides, "A Component-based Architecture for Flexible Integration of Robotic Systems," IEEE/RSJ Intl. Conf. on Intelligent Robots and Systems (IROS), Taipei, Taiwan, 2010.'
+
+  - authors_html: "<ins>M. Y. Jung</ins>, T. Xia, A. Deguet, R. Kumar, R. H. Taylor, and P. Kazanzides,"
+    title: "A Surgical Assistant Workstation (SAW) Application for a Teleoperated Surgical Robot System"
+    venue: "MICCAI Workshop on Systems and Architecture for Computer Assisted Interventions"
+    date_note: "Midas Journal, August 2009"
+    link: "http://www.midasjournal.org/browse/publication/653"
+    pdf: "/assets/papers/miccai09-wksp-MJ.pdf"
+    citation: 'M. Y. Jung, T. Xia, A. Deguet, R. Kumar, R. H. Taylor, and P. Kazanzides, "A Surgical Assistant Workstation (SAW) Application for a Teleoperated Surgical Robot System," MICCAI Workshop on Systems and Architecture for Computer Assisted Interventions, Midas Journal, Aug. 2009.'
+
+  - authors_html: "G. Cheon, I. H. Shin, <ins>M. Y. Jung</ins>, and H. C. Kim,"
+    title: "Implementation of a Real-time Multi-Channel Gateway Server in Ubiquitous Integrated Biotelemetry System for Emergency Care (UIBSEC)"
+    venue: "IEEE Engineering in Medicine and Biology Society (EMBS)"
+    date_note: "pp. 5207-5210, 2009"
+    link: "http://dx.doi.org/10.1109/IEMBS.2009.5334075"
+    citation: 'G. Cheon, I. H. Shin, M. Y. Jung, and H. C. Kim, "Implementation of a Real-time Multi-Channel Gateway Server in Ubiquitous Integrated Biotelemetry System for Emergency Care (UIBSEC)," IEEE EMBS, pp. 5207-5210, 2009.'
+
+  - authors_html: "<ins>M. Y. Jung</ins>, J. Kang, I. H. Shin, Y. Koo, G. J. Suh, and H. C. Kim,"
+    title: "Implementation of the Relay Server for the Ubiquitous Integrated Biotelemetry System for Emergency Care (UIBSEC) based on 3.5G HSDPA Technology"
+    venue: "IEEE Engineering in Medicine and Biology Society (EMBS)"
+    date_note: "pp. 6713-6716, 2007"
+    link: "http://dx.doi.org/10.1109/IEMBS.2007.4353901"
+    citation: 'M. Y. Jung, J. Kang, I. H. Shin, Y. Koo, G. J. Suh, and H. C. Kim, "Implementation of the Relay Server for the Ubiquitous Integrated Biotelemetry System for Emergency Care (UIBSEC) based on 3.5G HSDPA Technology," IEEE EMBS, pp. 6713-6716, 2007.'
+
+  - authors_html: "Y. Koo, J. Kang, I. H. Shin, <ins>M. Y. Jung</ins>, G. J. Suh, and H. C. Kim,"
+    title: "Preliminary Study of Motion Artifact Rejection for NIBP measurement in an Ambulance"
+    venue: "IEEE Engineering in Medicine and Biology Society (EMBS)"
+    date_note: "pp. 705-708, 2007"
+    link: "http://dx.doi.org/10.1109/IEMBS.2007.4352388"
+    citation: 'Y. Koo, J. Kang, I. H. Shin, M. Y. Jung, G. J. Suh, and H. C. Kim, "Preliminary Study of Motion Artifact Rejection for NIBP measurement in an Ambulance," IEEE EMBS, pp. 705-708, 2007.'
+
+  - authors_html: "J. Kang, I. H. Shin, Y. Koo, <ins>M. Y. Jung</ins>, G. J. Suh, and H. C. Kim,"
+    title: "HSDPA (3.5G)-Based Ubiquitous Integrated Biotelemetry System for Emergency Care"
+    venue: "IEEE Engineering in Medicine and Biology Society (EMBS)"
+    date_note: "pp. 3665-3668, 2007"
+    link: "http://dx.doi.org/10.1109/IEMBS.2007.4353126"
+    citation: 'J. Kang, I. H. Shin, Y. Koo, M. Y. Jung, G. J. Suh, and H. C. Kim, "HSDPA (3.5G)-Based Ubiquitous Integrated Biotelemetry System for Emergency Care," IEEE EMBS, pp. 3665-3668, 2007.'
+
+thesis:
+  - authors_html: "M. Y. Jung,"
+    title: "State-based Safety of Component-based Medical and Surgical Robot Systems"
+    venue: "Ph.D. thesis, The Johns Hopkins University, Baltimore, Maryland, USA, May. 2015"
+    link: "http://jhir.library.jhu.edu/handle/1774.2/39512"
+    pdf: "https://drive.google.com/open?id=0BwGcEiVvK4n9RUJmSXhUYW90SG8"
+    advisor_html: "Advisor: <a href='http://smarts.lcsr.jhu.edu/people/peter-kazanzides' target=_blank>Dr. Peter Kazanzides</a>"
+    committee_html: "Committee: <a href='http://www.cs.jhu.edu/~rht' target=_blank>Dr. Russell H. Taylor</a> and <a href='http://www.cs.jhu.edu/~scott' target=_blank>Dr. Scott Smith</a>"
+    citation: 'M. Y. Jung, "State-based Safety of Component-based Medical and Surgical Robot Systems," Ph.D. Thesis, The Johns Hopkins University, Baltimore, MD, May 2015. (Advisor: Dr. Peter Kazanzides; Committee: Dr. Russell H. Taylor, Dr. Scott Smith)'
+
+technical_reports:
+  - authors_html: "<u>M. Y. Jung</u> and Peter Kazanzides,"
+    title: "Calibration of Kinematic Parameters of the ROBODOC(R) System,"
+    venue: "Internal technical document for THINK Surgical Inc., Oct. 2014"
+    citation: 'M. Y. Jung and P. Kazanzides, "Calibration of Kinematic Parameters of the ROBODOC(R) System," Internal technical document for THINK Surgical Inc., Oct. 2014.'
+
+  - authors_html: "<u>M. Y. Jung</u> and Peter Kazanzides,"
+    title: "Calibration of Tool Parameters in the ROBODOC(R) System,"
+    venue: "Internal technical document for THINK Surgical Inc., Oct. 2014"
+    citation: 'M. Y. Jung and P. Kazanzides, "Calibration of Tool Parameters in the ROBODOC(R) System," Internal technical document for THINK Surgical Inc., Oct. 2014.'
+
+  - show_on_web: false
+    citation: 'M. Y. Jung, "Teleoperation of WAM and SAH Robots — Integration of Motion Planner with Robot Controller," Ph.D. Second Qualifying Project Report (Advisors: Drs. Gregory D. Hager, Simon Leonard, and Erion Plaku), Sep. 2011.'
+
+  - show_on_web: false
+    citation: 'M. Y. Jung, "A Component-based Architecture for Flexible Integration of Robotic Systems," Ph.D. First Qualifying Project Report (Advisor: Dr. Peter Kazanzides), Jul. 2010.'
