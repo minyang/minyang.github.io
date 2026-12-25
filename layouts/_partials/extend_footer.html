@@ -1,0 +1,68 @@
+<script>
+(() => {
+  // 1. On /search/, attach the active query (?q=...) to clicked result links.
+  const searchResults = document.getElementById('searchResults');
+  const searchInput = document.getElementById('searchInput');
+  if (searchResults && searchInput) {
+    searchResults.addEventListener('click', (e) => {
+      const link = e.target.closest('a[href]');
+      const q = searchInput.value.trim();
+      if (!link || !q) return;
+      const url = new URL(link.href, window.location.origin);
+      url.searchParams.set('q', q);
+      link.href = url.toString();
+    }, true);
+    return;
+  }
+
+  // 2. On destination pages, highlight matches from ?q=... and scroll to the first hit.
+  const q = new URLSearchParams(window.location.search).get('q');
+  if (!q) return;
+  const terms = [...new Set(q.trim().split(/\s+/).filter((t) => t.length >= 2))];
+  if (!terms.length) return;
+
+  const esc = (s) => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+  const pattern = new RegExp(`(${terms.map(esc).join('|')})`, 'gi');
+  const skipTags = new Set(['SCRIPT', 'STYLE', 'MARK', 'TEXTAREA', 'NOSCRIPT']);
+  const root = document.querySelector('.post-content') || document.querySelector('main');
+  if (!root) return;
+
+  const walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, {
+    acceptNode(node) {
+      const parent = node.parentElement;
+      if (!parent || skipTags.has(parent.tagName)) return NodeFilter.FILTER_REJECT;
+      pattern.lastIndex = 0;
+      return node.nodeValue && pattern.test(node.nodeValue)
+        ? NodeFilter.FILTER_ACCEPT
+        : NodeFilter.FILTER_REJECT;
+    },
+  });
+
+  const nodes = [];
+  while (walker.nextNode()) nodes.push(walker.currentNode);
+
+  let firstMark = null;
+  for (const node of nodes) {
+    pattern.lastIndex = 0;
+    const text = node.nodeValue;
+    const frag = document.createDocumentFragment();
+    let last = 0;
+    let m;
+    while ((m = pattern.exec(text)) !== null) {
+      if (m.index > last) frag.appendChild(document.createTextNode(text.slice(last, m.index)));
+      const mark = document.createElement('mark');
+      mark.className = 'search-highlight';
+      mark.textContent = m[0];
+      frag.appendChild(mark);
+      if (!firstMark) firstMark = mark;
+      last = pattern.lastIndex;
+    }
+    if (last < text.length) frag.appendChild(document.createTextNode(text.slice(last)));
+    node.parentNode.replaceChild(frag, node);
+  }
+
+  if (firstMark) {
+    firstMark.scrollIntoView({ behavior: 'smooth', block: 'center' });
+  }
+})();
+</script>
