@@ -10,52 +10,52 @@ ShowToc: true
 "**An Architectural Approach to Safety of Component-based Robotic Systems**,"
 _IEEE Intl. Conf. on Robotics and Automation (ICRA)_, Stockholm, Sweden, May 2016
 <a href='http://dx.doi.org/10.1109/ICRA.2016.7487511' target=_blank>{{< icon-link >}}</a>
-<a href='https://raw.githubusercontent.com/minyang/public/master/papers/icra16-MJ.pdf' target=_blank>{{< icon-download >}}</a>
+<a href='/assets/papers/icra16-MJ.pdf' target=_blank>{{< icon-download >}}</a>
 - <ins>M. Y. Jung</ins>, M. Balicki, A. Deguet, R. H. Taylor, and P. Kazanzides,
 "**Lessons Learned from the Development of Component-Based Medical Robot Systems**,"
 _Journal of Software Engineering for Robotics_, 5(2):25-41, Sep. 2014
 <a href='http://joser.unibg.it/index.php?journal=joser&page=issue&op=view&path%5B%5D=6' target=_blank>{{< icon-link >}}</a>
-<a href='https://raw.githubusercontent.com/minyang/public/master/papers/joser14-MJ.pdf' target=_blank>{{< icon-download >}}</a>
+<a href='/assets/papers/joser14-MJ.pdf' target=_blank>{{< icon-download >}}</a>
 - <ins>M. Y. Jung</ins>, Russell H. Taylor, and P. Kazanzides,
 "**Safety Design View: A Conceptual Framework for Systematic Understanding of Safety Features of Medical Robot Systems**,"
 _IEEE Intl. Conf. on Robotics and Automation (ICRA)_, Hong Kong, China, May 2014
 <a href='http://dx.doi.org/10.1109/ICRA.2014.6907107' target=_blank>{{< icon-link >}}</a>
-<a href='https://raw.githubusercontent.com/minyang/public/master/papers/icra14-MJ.pdf' target=_blank>{{< icon-download >}}</a>
+<a href='/assets/papers/icra14-MJ.pdf' target=_blank>{{< icon-download >}}</a>
 - <ins>M. Y. Jung</ins> and P. Kazanzides,
 "**Run-time Safety Framework for Component-based Medical Robots**,"
 _Medical Cyber Physical Systems Workshop_, CPSWeek 2013, Philadelphia, PA, USA, 2013
 <a href='http://mlab-upenn.github.io/medcps_workshop/2013' target=_blank>{{< icon-link >}}</a>
-<a href='https://raw.githubusercontent.com/minyang/public/master/papers/mcps13-MJ.pdf' target=_blank>{{< icon-download >}}</a>
+<a href='/assets/papers/mcps13-MJ.pdf' target=_blank>{{< icon-download >}}</a>
 - <ins>M. Y. Jung</ins> and P. Kazanzides,
 "**Fault Detection and Diagnosis for Component-based Robotic Systems**,"
 _IEEE Intl. Conf. on Technologies for Practical Robot Applications (TePRA)_, Boston, MA, USA, 2012
 <a href='http://dx.doi.org/10.1109/TePRA.2012.6269387' target=_blank>{{< icon-link >}}</a>
-<a href='https://raw.githubusercontent.com/minyang/public/master/papers/tepra12-MJ.pdf' target=_blank>{{< icon-download >}}</a>
+<a href='/assets/papers/tepra12-MJ.pdf' target=_blank>{{< icon-download >}}</a>
 - P. Kazanzides, <ins>M. Y. Jung</ins>, A. Deguet, B. Vagvolgyi, M. Balicki, and R. H. Taylor,
 "**Component-based software for dynamic configuration and control of computer assisted intervention systems**,"
 _MICCAI Workshop on Systems and Architecture for Computer Assisted Interventions_, Midas Journal, August 2011
 <a href='http://www.midasjournal.org/browse/publication/813' target=_blank>{{< icon-link >}}</a>
-<a href='https://raw.githubusercontent.com/minyang/public/master/papers/miccai11-wksp-MJ.pdf' target=_blank>{{< icon-download >}}</a>
+<a href='/assets/papers/miccai11-wksp-MJ.pdf' target=_blank>{{< icon-download >}}</a>
 - M. Balicki, T. Xia, <ins>M. Y. Jung</ins>, A. Deguet, B. Vagvolgyi, P. Kazanzides, and R. H. Taylor,
 "**Prototyping a Hybrid Cooperative and Tele-robotic Surgical System for Retinal Microsurgery**,"
 _MICCAI Workshop on Systems and Architecture for Computer Assisted Interventions_, Midas Journal, August 2011
 <a href='http://www.midasjournal.org/browse/publication/815' target=_blank>{{< icon-link >}}</a>
-<a href='https://raw.githubusercontent.com/minyang/public/master/papers/miccai11-wksp-eyesaw-MJ.pdf' target=_blank>{{< icon-download >}}</a>
+<a href='/assets/papers/miccai11-wksp-eyesaw-MJ.pdf' target=_blank>{{< icon-download >}}</a>
 - <ins>M. Y. Jung</ins>,
 "**A Layered Approach for Identifying Systematic Faults of Component-based Software Systems**,"
 _Proc. of the 16th Intl. Workshop on Component-Oriented Programming (WCOP)_, Boulder, Colorado, USA, 2011
 <a href='http://dl.acm.org/citation.cfm?id=2000296' target=_blank>{{< icon-link >}}</a>
-<a href='https://raw.githubusercontent.com/minyang/public/master/papers/wcop11-MJ.pdf' target=_blank>{{< icon-download >}}</a>
+<a href='/assets/papers/wcop11-MJ.pdf' target=_blank>{{< icon-download >}}</a>
 - <ins>M. Y. Jung</ins>, A. Deguet, and P. Kazanzides,
 "**A Component-based Architecture for Flexible Integration of Robotic Systems**,"
 _IEEE/RSJ Intl. Conf. on Intelligent Robots and Systems (IROS)_, Taipei, Taiwan, 2010
 <a href='http://dx.doi.org/10.1109/IROS.2010.5652394' target=_blank>{{< icon-link >}}</a>
-<a href='https://raw.githubusercontent.com/minyang/public/master/papers/iros10-MJ.pdf' target=_blank>{{< icon-download >}}</a>
+<a href='/assets/papers/iros10-MJ.pdf' target=_blank>{{< icon-download >}}</a>
 - <ins>M. Y. Jung</ins>, T. Xia, A. Deguet, R. Kumar, R. H. Taylor, and P. Kazanzides,
 "**A Surgical Assistant Workstation (SAW) Application for a Teleoperated Surgical Robot System**,"
 _MICCAI Workshop on Systems and Architecture for Computer Assisted Interventions_, Midas Journal, August 2009
 <a href='http://www.midasjournal.org/browse/publication/653' target=_blank>{{< icon-link >}}</a>
-<a href='https://raw.githubusercontent.com/minyang/public/master/papers/miccai09-wksp-MJ.pdf' target=_blank>{{< icon-download >}}</a>
+<a href='/assets/papers/miccai09-wksp-MJ.pdf' target=_blank>{{< icon-download >}}</a>
 - G. Cheon, I. H. Shin, <ins>M. Y. Jung</ins>, and H. C. Kim,
 "**Implementation of a Real-time Multi-Channel Gateway Server in Ubiquitous Integrated Biotelemetry System for Emergency Care (UIBSEC)**,"
 _IEEE Engineering in Medicine and Biology Society (EMBS)_, pp. 5207-5210, 2009
